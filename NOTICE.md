@@ -20,7 +20,8 @@ Apache-2.0, see `OAI-LICENSE`. The files under `Submission/TightCorner/` are Max
 
 Max Petersen's original contributions to the package are licensed under Apache-2.0: `LICENSE` and
 `MAX-NOTICE.md` are the files `LICENSE` and `NOTICE.md` of the package, copied byte for byte from commit
-`01e3b98c`. The copied OpenAI files keep their upstream license (`OAI-LICENSE`). The scalar certificate of
+`01e3b98c`. He also gave permission to copy the package for the public smoke test
+(https://github.com/bigospeedrun/verifier/issues/249#issuecomment-7424902823). The copied OpenAI files keep their upstream license (`OAI-LICENSE`). The scalar certificate of
 darkhipo keeps its license and notice (`DARKHIPO-LICENSE`, `DARKHIPO-NOTICE`, files of
 `reference/matroid-prophet-tight-corner-352d725190832358c125dca80350d7baa899317d/` of the package). No file of
 that directory is used by the Lean code of this fixture. The links of `MAX-NOTICE.md` point into the layout of the package.
@@ -39,7 +40,8 @@ Only the 200 Lean modules in the import closure of the package's `Submission.lea
 3. `Submission/OAI/Probability/MatroidProphet/Model.lean` is the file of the package. Compared with OpenAI's
    `lean/OAI/Probability/MatroidProphet/Model.lean`, Max Petersen changed it: it imports the trusted statement
    (`import Submission.MatroidProphetStatement` here) and omits the first section of definitions (through
-   `OneSampleChallenge`), which the statement now provides; it also has the definition `HiddenVectorChallengeSharp`
-   (constant `2⁻³⁸`), which OpenAI's file lacks. Apache-2.0 section 4(b): this is a modified file. We did not change it.
+   `OneSampleChallenge`), which the statement now provides. It also has the definition `HiddenVectorChallengeSharp`
+   (constant `2⁻³⁸`), which OpenAI's file lacks; that definition came with the bottlebrushes snapshot, not from Max
+   Petersen. Apache-2.0 section 4(b): this is a modified file. We did not change it.
 4. Not moved: `README.md`, `NOTICE.md`, `lakefile.toml`, `lake-manifest.json`, `lean-toolchain`, the audit scripts and
    logs, `reference/` and `improved_fraction.txt` of the package (the verifier does not read them).
